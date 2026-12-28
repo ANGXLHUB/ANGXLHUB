@@ -1,0 +1,1 @@
+quiero que sea un archivo main.lua para esto loadstring(game:HttpGet("TU_URL_PUBLICA_RAW"))()
